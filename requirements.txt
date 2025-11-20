@@ -1,0 +1,10 @@
+numpy<2.0
+datasets
+detoxify
+presidio-analyzer
+transformers
+torch
+fasttext
+trafilatura
+tqdm
+lxml_html_clean
